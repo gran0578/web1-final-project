@@ -7,7 +7,7 @@
 </head>
 <body>
 
-    <!-- Added a header with a class, setting up the header text using div header-container
+    <!-- Added a header with a class "site-header", setting up the header using div header-container
      Additionally, I added the Three Star Media logo using img src from the images folder-->
     <header class="site-header" id="home">
         <div class="header-container">
@@ -29,6 +29,51 @@
         <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
 </nav>
+
+<!-- Added a working searchbar with details like the magnifying glass icon (or at least where it's going to be...) -->
+<form class="searchbar" action="#" method="get" role="search">
+    <label for="searching" class="hidden">Search</label>
+    <input type="search" id="searching" name="q" placeholder="Search" class="search-input">
+    <button type="submit" class="search-button" aria-label="Submit Search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+</form>
+</div>
+</header>
+
+<!-- Added the title, connect with us button and placeholder lorem ipsum text. 
+ All under corresponding classes to specify that it's for the hero section -->
+<main>
+    <section class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-container">
+                <h1 class="hero-welcomingtitle">Welcome to Three Star Media</h1>
+                <p class="hero-text">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid accusantium repellat minima dolor deserunt! Distinctio eaque officiis quas veniam velit? Maxime at quam ipsam deserunt, alias amet vitae obcaecati suscipit.
+                </p>
+                <a href="#contact" class="primary button">
+                    Connect with us <i class="fa-solid fa-caret-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Added the ping pong table image from images folder, lorem ipsum placeholder text underneath the About Us header -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="images/about-us.jpg" alt="Office ping pong table and workspace">
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">About Us</h2>
+                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque commodi perferendis deserunt nostrum rem. Eveniet dolore veritatis nemo quis maxime aliquam similique autem quos soluta, doloremque laboriosam unde quod. Fugiat!</p>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quibusdam beatae blanditiis reiciendis totam consequuntur dolorum possimus dicta accusamus cupiditate autem? Repudiandae animi distinctio veniam. Quaerat fugit suscipit eos ex unde!</p>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    
 
 </body>
 </html>
