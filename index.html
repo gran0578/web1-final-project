@@ -15,34 +15,29 @@
             <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
             </div>
 
-    <!-- Was told that aria-label could be useful for reading off the title of a name if there
-     isn't already text on screen, so I used it to read off the Main Nav just in case.
-     
-    Created a main-nav with a list of the requested navigation menu text -->
-    <nav class="main-nav" aria-label="Main Navigation">
-        <ul class="nav-list">
-        <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
-        <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
-        <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
-        <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
-        <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-    </ul>
-</nav>
+        <!-- Was told that aria-label could be useful for reading off the title of a name if there
+        isn't already text on screen, so I used it to read off the Main Nav just in case.
+        
+        Created a main-nav with a list of the requested navigation menu text -->
+        <nav class="main-nav" aria-label="Main Navigation">
+            <ul class="nav-list">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
 
 <!-- Added a working searchbar with details like the magnifying glass icon (or at least where it's going to be...) -->
-<form class="searchbar" action="#" method="get" role="search">
-    <label for="searching" class="hidden">Search</label>
-    <input type="search" id="searching" name="q" placeholder="Search" class="search-input">
-    <button type="submit" class="search-button" aria-label="Submit Search">
-        <i class="fa-solid fa-magnifying-glass"></i>
-    </button>
-</form>
-</div>
-</header>
-
-<!-- Added the title, connect with us button and placeholder lorem ipsum text. 
- All under corresponding classes to specify that it's for the hero section -->
-<main>
+    <form class="searchbar" action="#" method="get" role="search">
+        <label for="searching" class="hidden">Search</label>
+        <input type="search" id="searching" name="q" placeholder="Search" class="search-input">
+        <button type="submit" class="search-button" aria-label="Submit Search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+    </form>
+    </div>
     <section class="hero-section">
         <div class="hero-overlay">
             <div class="hero-container">
@@ -59,6 +54,11 @@
             </div>
         </div>
     </section>
+    </header>
+
+<!-- Added the title, connect with us button and placeholder lorem ipsum text. 
+ All under corresponding classes to specify that it's for the hero section -->
+<main>
 
     <!-- Added the ping pong table image from images folder, lorem ipsum placeholder text underneath the About Us header and nav jumps to About Us section-->
     <section class="about-section" id="about">
@@ -86,7 +86,7 @@
                     <h3 class="service-title">Digital Transformation</h3>
                     <p class="service-text">
                         Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fuga, harum tempore! Assumenda aut saepe voluptatum. Atque aut consectetur ipsam doloremque veniam corrupti unde. Dolorum voluptatem corporis voluptas voluptates, vero quam?</p>
-                        <a href="#" class="dark button">
+                        <a href="#" class="dark-button">
                             Digital Plans <span>&#9654;</span>
                         </a>
                 </div>
@@ -100,7 +100,7 @@
             <h3 class="service-title">Marketing</h3>
             <p class="service-text">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo provident delectus odio necessitatibus exercitationem quas qui possimus distinctio, velit quibusdam ullam earum molestias! Explicabo autem, id placeat vitae quod dolore?</p>
-                <a href="#" class="dark button">
+                <a href="#" class="dark-button">
                     Marketing Plans <span>&#9654;</span>
                 </a>
         </div>
@@ -113,7 +113,7 @@
             <h3 class="service-title">Video Productions</h3>
             <p class="service-text">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
-                <a href="#" class="dark button">
+                <a href="#" class="dark-button">
                     Video Plans <span>&#9654;</span>
                 </a>
         </div>
@@ -126,7 +126,7 @@
             <h3 class="service-title">Web Development</h3>
             <p class="service-text">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
-                <a href="#" class="dark button">
+                <a href="#" class="dark-button">
                     Web Plans <span>&#9654;</span>
                 </a>
         </div>
@@ -139,7 +139,7 @@
             <h3 class="service-title">Print</h3>
             <p class="service-text">
                 Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
-                <a href="#" class="dark button">
+                <a href="#" class="dark-button">
                     Print Plans <span>&#9654;</span>
                 </a>
         </div>
@@ -149,7 +149,7 @@
     </section>
 
     <!-- Added the "Our Vision" as the title using h2 and classifying it under section-title, added lorem ipsum placeholder text using p tag -->
-    <section class="our=vision-section">
+    <section class="our-vision-section">
         <div class="container vision-content">
             <h2 class="section-title">Our Vision</h2>
             <p class="vision-text">
@@ -164,7 +164,7 @@
     <section class="team-section" id="team">
         <div class="container">
             <h2 class="section-title">Our Team</h2>
-        <div class="team=grid">
+        <div class="team-grid">
 
             <!-- Added John Doe's Photo Card using img src, classifying all of the text in the p and hr tags -->
             <article class="team-photo">
