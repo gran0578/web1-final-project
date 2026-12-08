@@ -1,271 +1,267 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>web-1-final-project - Chaunce Grant-Kusmider</title>
-</head>
-<body>
+  </head>
+  <body>
 
     <!-- Added a header with a class "site-header", setting up the header using div header-container
      Additionally, I added the Three Star Media logo using img src from the images folder-->
     <header class="site-header" id="home">
-        <div class="header-container">
+      <div class="header-container">
         <div class="logo">
-            <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
-            </div>
+          <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
+        </div>
 
         <!-- Was told that aria-label could be useful for reading off the title of a name if there
         isn't already text on screen, so I used it to read off the Main Nav just in case.
         
         Created a main-nav with a list of the requested navigation menu text -->
         <nav class="main-nav" aria-label="Main Navigation">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
-                <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
-                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
-                <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
-                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
+          <ul class="nav-list">
+            <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
+            <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
         </nav>
 
-<!-- Added a working searchbar with details like the magnifying glass icon (or at least where it's going to be...) -->
-    <form class="searchbar" action="#" method="get" role="search">
-        <label for="searching" class="hidden">Search</label>
-        <input type="search" id="searching" name="q" placeholder="Search" class="search-input">
-        <button type="submit" class="search-button" aria-label="Submit Search">
+        <!-- Added a working searchbar with details like the magnifying glass icon (or at least where it's going to be...) -->
+        <form class="searchbar" action="#" method="get" role="search">
+          <label for="searching" class="hidden">Search</label>
+          <input type="search" id="searching" name="q" placeholder="Search" class="search-input">
+          <button type="submit" class="search-button" aria-label="Submit Search">
             <i class="fa-solid fa-magnifying-glass"></i>
-        </button>
-    </form>
-    </div>
-    <section class="hero-section">
+          </button>
+        </form>
+      </div>
+      <section class="hero-section">
         <div class="hero-overlay">
-            <div class="hero-container">
-                <div class="about-image">
-                <img src="images/main-banner.jpg" alt="Office ping pong table and workspace">
+          <div class="hero-container">
+            <div class="about-image">
+              <img src="images/main-banner.jpg" alt="Office ping pong table and workspace">
             </div>
-                <h1 class="hero-welcomingtitle">Welcome to Three Star Media</h1>
-                <p class="hero-text">
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid accusantium repellat minima dolor deserunt! Distinctio eaque officiis quas veniam velit? Maxime at quam ipsam deserunt, alias amet vitae obcaecati suscipit.
-                </p>
-                <a href="#contact" class="primary button">
-                    Connect with us <span>&#9654;</span>
-                </a>
-            </div>
+            <h1 class="hero-welcomingtitle">Welcome to Three Star Media</h1>
+            <p class="hero-text">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid accusantium repellat minima dolor deserunt! Distinctio eaque officiis quas veniam velit? Maxime at quam ipsam deserunt, alias amet vitae obcaecati suscipit.
+            </p>
+            <a href="#contact" class="primary button">
+              Connect with us <span>&#9654;</span>
+            </a>
+          </div>
         </div>
-    </section>
+      </section>
     </header>
 
-<!-- Added the title, connect with us button and placeholder lorem ipsum text. 
- All under corresponding classes to specify that it's for the hero section -->
-<main>
+    <main>
 
-    <!-- Added the ping pong table image from images folder, lorem ipsum placeholder text underneath the About Us header and nav jumps to About Us section-->
-    <section class="about-section" id="about">
+      <!-- Added the ping pong table image from images folder, lorem ipsum placeholder text underneath the About Us header and nav jumps to About Us section-->
+      <section class="about-section" id="about">
         <div class="about-container">
-            <div class="about-image">
-                <img src="images/about-us.jpg" alt="Office ping pong table and workspace">
-                </div>
-                <div class="about-content">
-                    <h2 class="section-title">About Us</h2>
-                    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque commodi perferendis deserunt nostrum rem. Eveniet dolore veritatis nemo quis maxime aliquam similique autem quos soluta, doloremque laboriosam unde quod. Fugiat!</p>
-                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quibusdam beatae blanditiis reiciendis totam consequuntur dolorum possimus dicta accusamus cupiditate autem? Repudiandae animi distinctio veniam. Quaerat fugit suscipit eos ex unde!</p>
-            </div>
+          <div class="about-image">
+            <img src="images/about-us.jpg" alt="Office ping pong table and workspace">
+          </div>
+          <div class="about-content">
+            <h2 class="section-title">About Us</h2>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque commodi perferendis deserunt nostrum rem. Eveniet dolore veritatis nemo quis maxime aliquam similique autem quos soluta, doloremque laboriosam unde quod. Fugiat!</p>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quibusdam beatae blanditiis reiciendis totam consequuntur dolorum possimus dicta accusamus cupiditate autem? Repudiandae animi distinctio veniam. Quaerat fugit suscipit eos ex unde!</p>
+          </div>
         </div>
-    </section>
+      </section>
 
-    <!-- Added the top of the services section, header for the "Our Services" title,
+      <!-- Added the top of the services section, header for the "Our Services" title,
      digital image from image folder using img src, nav now jumps to Services Section  -->
-    <section class="services-section" id="services">
+      <section class="services-section" id="services">
         <div class="container">
-            <h2 class="section-title"> Our Services</h2>
-        <div class="services-grid">
+          <h2 class="section-title"> Our Services</h2>
+          <div class="services-grid">
             <article class="service-photo">
-                <img src="images/digital.jpg" alt="Person using a laptop and cellphone simultaneously">
-                <div class="service-body">
-                    <h3 class="service-title">Digital Transformation</h3>
-                    <p class="service-text">
-                        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fuga, harum tempore! Assumenda aut saepe voluptatum. Atque aut consectetur ipsam doloremque veniam corrupti unde. Dolorum voluptatem corporis voluptas voluptates, vero quam?</p>
-                        <a href="#" class="dark-button">
-                            Digital Plans <span>&#9654;</span>
-                        </a>
-                </div>
+              <img src="images/digital.jpg" alt="Person using a laptop and cellphone simultaneously">
+              <div class="service-body">
+                <h3 class="service-title">Digital Transformation</h3>
+                <p class="service-text">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit. Fuga, harum tempore! Assumenda aut saepe voluptatum. Atque aut consectetur ipsam doloremque veniam corrupti unde. Dolorum voluptatem corporis voluptas voluptates, vero quam?</p>
+                <a href="#" class="dark-button">
+                  Digital Plans <span>&#9654;</span>
+                </a>
+              </div>
             </article>
 
             <!-- Added the Marketing Section to "Our Services",
              using the "marketing" jpg image through img src, pretty much exactly what's above this code but different writing and image -->
-    <article class="service-photo">
-        <img src="images/marketing.jpg" alt="Laptop displaying analytics graphs">
-        <div class="service-body">
-            <h3 class="service-title">Marketing</h3>
-            <p class="service-text">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo provident delectus odio necessitatibus exercitationem quas qui possimus distinctio, velit quibusdam ullam earum molestias! Explicabo autem, id placeat vitae quod dolore?</p>
+            <article class="service-photo">
+              <img src="images/marketing.jpg" alt="Laptop displaying analytics graphs">
+              <div class="service-body">
+                <h3 class="service-title">Marketing</h3>
+                <p class="service-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Explicabo provident delectus odio necessitatibus exercitationem quas qui possimus distinctio, velit quibusdam ullam earum molestias! Explicabo autem, id placeat vitae quod dolore?</p>
                 <a href="#" class="dark-button">
-                    Marketing Plans <span>&#9654;</span>
+                  Marketing Plans <span>&#9654;</span>
                 </a>
-        </div>
-    </article>
+              </div>
+            </article>
 
-    <!-- Added the Video Production section to "Our Services", more of the same as previous except different wording like "Video Productions" -->
-    <article class="service-photo">
-        <img src="images/video.jpg" alt="A hand holding a cellphone opening Youtube">
-        <div class="service-body">
-            <h3 class="service-title">Video Productions</h3>
-            <p class="service-text">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
+            <!-- Added the Video Production section to "Our Services", more of the same as previous except different wording like "Video Productions" -->
+            <article class="service-photo">
+              <img src="images/video.jpg" alt="A hand holding a cellphone opening Youtube">
+              <div class="service-body">
+                <h3 class="service-title">Video Productions</h3>
+                <p class="service-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
                 <a href="#" class="dark-button">
-                    Video Plans <span>&#9654;</span>
+                  Video Plans <span>&#9654;</span>
                 </a>
-        </div>
-    </article>
+              </div>
+            </article>
 
-<!-- Added the Web Development section to "Our Services", more of the same as previous except different wording like "Web Development" -->
-    <article class="service-photo">
-        <img src="images/web.jpg" alt="A cellphone and pen laying on a notebook">
-        <div class="service-body">
-            <h3 class="service-title">Web Development</h3>
-            <p class="service-text">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
+            <!-- Added the Web Development section to "Our Services", more of the same as previous except different wording like "Web Development" -->
+            <article class="service-photo">
+              <img src="images/web.jpg" alt="A cellphone and pen laying on a notebook">
+              <div class="service-body">
+                <h3 class="service-title">Web Development</h3>
+                <p class="service-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
                 <a href="#" class="dark-button">
-                    Web Plans <span>&#9654;</span>
+                  Web Plans <span>&#9654;</span>
                 </a>
-        </div>
-    </article>
+              </div>
+            </article>
 
-<!-- Added the Print section to "Our Services", more of the same as previous except different wording like "Print". Ended the section with ending div, section and article tags -->
-    <article class="service-photo">
-        <img src="images/print.jpg" alt="A row of colorful newspaper dispenser boxes on a sidewalk">
-        <div class="service-body">
-            <h3 class="service-title">Print</h3>
-            <p class="service-text">
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
+            <!-- Added the Print section to "Our Services", more of the same as previous except different wording like "Print". Ended the section with ending div, section and article tags -->
+            <article class="service-photo">
+              <img src="images/print.jpg" alt="A row of colorful newspaper dispenser boxes on a sidewalk">
+              <div class="service-body">
+                <h3 class="service-title">Print</h3>
+                <p class="service-text">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias sint sed doloribus maxime quasi excepturi repellendus velit praesentium quos unde est earum minima illo nam architecto veritatis culpa, quo suscipit!</p>
                 <a href="#" class="dark-button">
-                    Print Plans <span>&#9654;</span>
+                  Print Plans <span>&#9654;</span>
                 </a>
+              </div>
+            </article>
+          </div>
         </div>
-    </article>
-    </div>
-    </div>
-    </section>
+      </section>
 
-    <!-- Added the "Our Vision" as the title using h2 and classifying it under section-title, added lorem ipsum placeholder text using p tag -->
-    <section class="our-vision-section">
+      <!-- Added the "Our Vision" as the title using h2 and classifying it under section-title, added lorem ipsum placeholder text using p tag -->
+      <section class="our-vision-section">
         <div class="container vision-content">
-            <h2 class="section-title">Our Vision</h2>
-            <p class="vision-text">
-                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos rerum accusantium aliquam dolor fugit, mollitia fuga illum atque. Eos, possimus. Accusantium, consectetur! Ullam officiis dolorum dicta excepturi consequuntur, veniam placeat.</p>
-                <a href="#" class="button outline">
-                    Learn More <span>&#9654;</span>
-                </a>
+          <h2 class="section-title">Our Vision</h2>
+          <p class="vision-text">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos rerum accusantium aliquam dolor fugit, mollitia fuga illum atque. Eos, possimus. Accusantium, consectetur! Ullam officiis dolorum dicta excepturi consequuntur, veniam placeat.</p>
+          <a href="#" class="button outline">
+            Learn More <span>&#9654;</span>
+          </a>
         </div>
-    </section>
+      </section>
 
-    <!-- Nav now directs to "Team" section -->
-    <section class="team-section" id="team">
+      <!-- Nav now directs to "Team" section -->
+      <section class="team-section" id="team">
         <div class="container">
-            <h2 class="section-title">Our Team</h2>
-        <div class="team-grid">
+          <h2 class="section-title">Our Team</h2>
+          <div class="team-grid">
 
             <!-- Added John Doe's Photo Card using img src, classifying all of the text in the p and hr tags -->
             <article class="team-photo">
-                <img src="images/john.jpg" alt="Portrait of John Doe" class="team-img">
-                <div class="team-body">
-                    <h3 class="team-name">John Doe</h3>
-                    <p class="role">CEO and Co-owner</p>
-                    <hr class="team-divider">
-                    <p class="team-bio">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda error laudantium explicabo, doloribus ea illum placeat doloremque repellendus repudiandae in quis, asperiores fugiat, ipsam ducimus. Vero eum tempore id assumenda.</p>
-                </div>
+              <img src="images/john.jpg" alt="Portrait of John Doe" class="team-img">
+              <div class="team-body">
+                <h3 class="team-name">John Doe</h3>
+                <p class="role">CEO and Co-owner</p>
+                <hr class="team-divider">
+                <p class="team-bio">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda error laudantium explicabo, doloribus ea illum placeat doloremque repellendus repudiandae in quis, asperiores fugiat, ipsam ducimus. Vero eum tempore id assumenda.</p>
+              </div>
             </article>
 
             <!-- Added Bob Rite's Photo Card using img src, classifying all of the text in the p and hr before ending the articles, divs and section -->
             <article class="team-photo">
-                <img src="images/bob.jpg" alt="Portrait of Bob Rite" class="team-img">
-                <div class="team-body">
-                    <h3 class="team-name">Bob Rite</h3>
-                    <p class="role">CFO and Co-owner</p>
-                    <hr class="team-divider">
-                    <p class="team-bio">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda error laudantium explicabo, doloribus ea illum placeat doloremque repellendus repudiandae in quis, asperiores fugiat, ipsam ducimus. Vero eum tempore id assumenda.</p>
-                </div>
+              <img src="images/bob.jpg" alt="Portrait of Bob Rite" class="team-img">
+              <div class="team-body">
+                <h3 class="team-name">Bob Rite</h3>
+                <p class="role">CFO and Co-owner</p>
+                <hr class="team-divider">
+                <p class="team-bio">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Assumenda error laudantium explicabo, doloribus ea illum placeat doloremque repellendus repudiandae in quis, asperiores fugiat, ipsam ducimus. Vero eum tempore id assumenda.</p>
+              </div>
             </article>
+          </div>
         </div>
-        </div>
-    </section>
+      </section>
 
-    <!-- Added the "Contact Us" as the title using h2, created the form using form, id, name and type, making it a requirement using required
+      <!-- Added the "Contact Us" as the title using h2, created the form using form, id, name and type, making it a requirement using required
      Created a Submit Button using button tag. Classifying everything for CSS edits later on  -->
-    <section class="contact-section" id="contact">
+      <section class="contact-section" id="contact">
         <div class="container">
-            <h2 class="section-title">Contact Us</h2>
+          <h2 class="section-title">Contact Us</h2>
 
-            <div class="contact-grid">
-                <div class="contact-form-wrapper">
-                    <h3 class="subsection-title">Send us a message</h3>
-                    <form action="#" method="post" class="contact-form">
+          <div class="contact-grid">
+            <div class="contact-form-wrapper">
+              <h3 class="subsection-title">Send us a message</h3>
+              <form action="#" method="post" class="contact-form">
 
-                        <div class="form-group">
-                            <label for="full-name">Full Name</label>
-                            <input type="text" id="full-name" name="full-name" class="form-control" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" class="form-control" required>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email">Message</label>
-                            <input id="message" name="message" class="form-control" required>
-                        </div>
-
-                        <button type="submit" class="submit button">Send</button>
-                    </form>
+                <div class="form-group">
+                  <label for="full-name">Full Name</label>
+                  <input type="text" id="full-name" name="full-name" class="form-control" required>
                 </div>
 
-
-                <!-- Added the "Hours of Operation" section using the subsection-title class I've created and h3, used thead to make a table header, tr for the rows that td (the hours of operation) are inside. -->
-                <div class="hours-wrapper">
-                    <h3 class="subsection-title">Hours of operation</h3>
-                    <table class="hours-table">
-                        <thead>
-                            <tr>
-                                <th scope="col">Days</th>
-                                <th scope="col">Hours</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Monday - Friday</td>
-                                <td>9 AM - 6PM</td>
-                            </tr>
-                            <tr>
-                                <td>Saturday - Sunday</td>
-                                <td>Closed</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email" class="form-control" required>
                 </div>
 
-                <!-- Added the Algonquin College map by embedding it through Google Maps, share, embed html and pasting it. Used h3 to label the Location. -->
-                <div class="location-wrapper">
-                    <h3 class="subsection-title">Location</h3>
-                    <div class="map-container">
-                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42701.80465271495!2d-75.83245795136722!3d45.349844399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1sen!2sca!4v1796067121886!5m2!1sen!2sca" width= "600" height= "450" style= "border:0;" allowfullscreen= "" loading= "lazy" referrerpolicy="no-referrer-when-downgrade" title="Three Star Media Location on Google Maps"></iframe>
-                    </div>
+                <div class="form-group">
+                  <label for="email">Message</label>
+                  <input id="message" name="message" class="form-control" required>
                 </div>
+
+                <button type="submit" class="submit button">Send</button>
+              </form>
             </div>
+
+            <!-- Added the "Hours of Operation" section using the subsection-title class I've created and h3, used thead to make a table header, tr for the rows that td (the hours of operation) are inside. -->
+            <div class="hours-wrapper">
+              <h3 class="subsection-title">Hours of operation</h3>
+              <table class="hours-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Days</th>
+                    <th scope="col">Hours</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Monday - Friday</td>
+                    <td>9 AM - 6PM</td>
+                  </tr>
+                  <tr>
+                    <td>Saturday - Sunday</td>
+                    <td>Closed</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <!-- Added the Algonquin College map by embedding it through Google Maps, share, embed html and pasting it. Used h3 to label the Location. -->
+            <div class="location-wrapper">
+              <h3 class="subsection-title">Location</h3>
+              <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42701.80465271495!2d-75.83245795136722!3d45.349844399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1sen!2sca!4v1796067121886!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Three Star Media Location on Google Maps"></iframe>
+              </div>
+            </div>
+          </div>
         </div>
-    </section>
+      </section>
 
-</main>
+    </main>
 
-<!-- Added the "Footer" section using footer tag, wrote out copyright similar to the mock up using p tag and href linked Unsplash for underneath the footer -->
-<footer class="site-footer">
- <div class="container">
-    <p class="copyright">&copy; Copyright Three Media Star Media, 2020</p>
-    <p class="credits">All images are taken from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
- </div>
-</footer>
+    <!-- Added the "Footer" section using footer tag, wrote out copyright similar to the mock up using p tag and href linked Unsplash for underneath the footer -->
+    <footer class="site-footer">
+      <div class="container">
+        <p class="copyright">&copy; Copyright Three Media Star Media, 2020</p>
+        <p class="credits">All images are taken from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
+      </div>
+    </footer>
 
-
-</body>
+  </body>
 </html>
