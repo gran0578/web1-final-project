@@ -7,7 +7,7 @@
   </head>
   <body>
 
-    <!-- Added a header with a class "site-header", setting up the header using div header-container
+    <!-- Added a header with a class "site-header", using div header-container to easier classify this section for CSS
      Additionally, I added the Three Star Media logo using img src from the images folder-->
     <header class="site-header" id="home">
       <div class="header-container">
@@ -15,10 +15,10 @@
           <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
         </div>
 
-        <!-- Was told that aria-label could be useful for reading off the title of a name if there
+        <!-- Programmer friend informed me that aria-label could be useful for reading off the title of a name if there
         isn't already text on screen, so I used it to read off the Main Nav just in case.
         
-        Created a main-nav with a list of the requested navigation menu text -->
+        Created a main-nav with a an unordered list of the requested navigation menu text, all classed for ease of access during CSS -->
         <nav class="main-nav" aria-label="Main Navigation">
           <ul class="nav-list">
             <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
@@ -38,6 +38,8 @@
           </button>
         </form>
       </div>
+
+      <!-- Added the Hero Section with classified div tags to make editing them in CSS easier. Lorem ipsum placeholder text using p tag and h1 for headers. <span>&#9654;</span> is code I searched up that creates solid right triangles -->
       <section class="hero-section">
         <div class="hero-overlay">
           <div class="hero-container">
@@ -211,7 +213,7 @@
                 </div>
 
                 <div class="form-group">
-                  <label for="email">Message</label>
+                  <label for="message">Message</label>
                   <input id="message" name="message" class="form-control" required>
                 </div>
 
@@ -246,7 +248,7 @@
             <div class="location-wrapper">
               <h3 class="subsection-title">Location</h3>
               <div class="map-container">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42701.80465271495!2d-75.83245795136722!3d45.349844399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1sen!2sca!4v1796067121886!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Three Star Media Location on Google Maps"></iframe>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d42701.80465271495!2d-75.83245795136722!3d45.349844399999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce0718cc4a6ad7%3A0xc6cc467725843e2b!2sAlgonquin%20College%20-%20Ottawa%20Campus!5e1!3m2!1sen!2sca!4v1796067121886!5m2!1sen!2sca" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Three Star Media Location on Google Maps"></iframe>
               </div>
             </div>
           </div>

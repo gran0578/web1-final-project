@@ -47,3 +47,83 @@ table {
 	border-spacing: 0;
 }
 
+
+/***************************************************************
+
+                        Start of CSS
+
+*****************************************************************/
+
+
+/* three containers that were classified in HTML grouped together for ease of change.
+Using width to force the container to fill up the available space on mobile devices.
+max-width stops my content from spilling off the page infinitely.
+rem is preferred for typography/styling, as px (as you said) is better for fixed elements such as borders */
+.container, .about-container, .hero-container {
+	width: 100%;
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 1rem;
+}
+
+/* font-weight bolds text, font-size is self explanatory, 
+margin-bottom pushes whatever content is underneath further down allowing breathing room for lorem ipsum text */
+.section-title {
+	font-size: 2rem;
+	font-weight: 700;
+	color: black;
+	margin-bottom: 1rem;
+}
+
+.subsection-title {
+	font-size: 1.5rem;
+	font-weight: 700;
+	color: black;
+	margin-bottom: 0.75rem;
+}
+
+/* display inline-flex, align-items center and gap all allow the elements with class button to sit 
+inline with the content whilst turning the inside into a flexbox container that will center text.
+transition smoothly animates the opacity and background-color over 0.2 seconds as apposed to instantly.
+Adding a 2px solid transparent border on the base .button ensures that .button.outline adds a visible border while everything else remains intact */
+.button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 1rem 1.5rem;
+	font-size: 1.1rem;
+	font-weight: 600;
+	cursor: pointer;
+	border: 2px solid transparent;
+	transition: opacity 0.2s ease, background-color 0.2s ease;
+}
+
+/* hovering over anything with class button now fades to a lower opacity */
+.button:hover, .button:focus-visible {
+	opacity: 0.9;
+}
+
+.primary.button {
+	background-color: #c78c06;
+	color: black;
+}
+
+ /* similar to the base .button except margin-top ensures that its content is pushed down below anything with the dark-button class */
+.dark-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	padding: 0.9rem 1.4rem;
+	font-size: 1rem;
+	font-weight: 600;
+	background-color: black;
+	color: white;
+	margin-top: 0.75rem;
+}
+
+.button.outline {
+	background-color: darkslategray;
+	color: white;
+	border-color: #c78c06;
+}
+
