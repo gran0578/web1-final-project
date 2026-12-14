@@ -7,7 +7,8 @@
     <link rel="stylesheet" href="Styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
   </head>
   <body>
 
@@ -15,7 +16,7 @@
      Additionally, I added the Three Star Media logo using img src from the images folder-->
     <header class="site-header" id="home">
       <div class="header-container">
-        <div class="logo">
+        <div class="logo-image">
           <img src="images/logo.png" alt="Three Star Media Logo" class="logo">
         </div>
 
@@ -25,7 +26,7 @@
         Created a main-nav with an unordered list of the requested navigation menu text, all classed for ease of access during CSS -->
         <nav class="main-nav" aria-label="Main Navigation">
           <ul class="nav-list">
-            <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+            <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
             <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
             <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
             <li class="nav-item"><a href="#team" class="nav-link">Team</a></li>
@@ -158,6 +159,7 @@
       <!-- Added the "Our Vision" as the title using h2 and classifying it under section-title, added lorem ipsum placeholder text using p tag -->
       <section class="our-vision-section">
         <div class="container vision-content">
+          <img src="images/vision.jpg" alt="Aesthetically pleasing paper boats">
           <h2 class="section-title">Our Vision</h2>
           <p class="vision-text">
             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dignissimos rerum accusantium aliquam dolor fugit, mollitia fuga illum atque. Eos, possimus. Accusantium, consectetur! Ullam officiis dolorum dicta excepturi consequuntur, veniam placeat.</p>
@@ -221,7 +223,7 @@
 
                 <div class="form-group">
                   <label for="message">Message</label>
-                  <input id="message" name="message" class="form-control" required>
+                  <textarea id="message" name="message" class="form-control" rows="5" required> </textarea>
                 </div>
 
                 <button type="submit" class="submit button">Send</button>
@@ -267,7 +269,7 @@
     <!-- Added the "Footer" section using footer tag, wrote out copyright similar to the mock up using p tag and href linked Unsplash for underneath the footer -->
     <footer class="site-footer">
       <div class="container">
-        <p class="copyright">&copy; Copyright Three Media Star Media, 2020</p>
+        <p class="copyright">&copy; Copyright Three Media Star Media, 2026</p>
         <p class="credits">All images are taken from <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a></p>
       </div>
     </footer>
