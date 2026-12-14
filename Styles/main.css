@@ -298,12 +298,14 @@ p {
     color: var(--light);
 }
 
-/* A dark, transparent layer between the image in the banner and the text. This just helps the white text stand out. */
+/* A dark, transparent layer between the image in the banner and the text. This just helps the white text stand out.
+Wasn't sure why my main banner image wasn't popping up, so I asked AI overview the reasoning.
+It recommended to use rgba so that I can tweak the black's opacity */
 .hero-container::before {
     position: absolute;
     z-index: -1;
     inset: 0;
-    background-color: black;
+    background-color: rgba(0, 0, 0, 0.5);
     content: "";
 }
 
@@ -482,7 +484,7 @@ p {
     position: absolute;
     z-index: -1;
     inset: 0;
-    background-color: black;
+    background-color: rgba(0, 0, 0, 0.5);
     content: "";
 }
 
