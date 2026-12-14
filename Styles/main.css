@@ -1,3 +1,15 @@
+/* Font imported from Google Fonts (Open Sans) */
+.google-sans-flex-opensansfont {
+  font-family: "Google Sans Flex", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "wdth" 100,
+    "ROND" 0;
+}
+
 /* http://meyerweb.com/eric/tools/css/reset/ 
    v2.0 | 20110126
    License: none (public domain)
@@ -50,10 +62,143 @@ table {
 
 /***************************************************************
 
-                        Start of CSS
+            Start of CSS (Typography, Elements to reuse)
 
 *****************************************************************/
 
+/* Used Google's AI overview for reminding me what certain tags and elements do what.
+   Used Google Gemini to properly organize my CSS elements. */
+
+/* Sets main headings like the About Us or Our Services in large,
+ bold and black. Made the line spacing and space below tighter. In the image,
+ section headings sit cleanly above content with light spacing */
+.section-title {
+	font-size: 2.25rem;
+	font-weight: 700;
+	color: black;
+	margin-bottom: 1rem;
+	line-height: 1.2;
+}
+
+/* This styles the subsection headings to be slightly smaller and bold in black with less bottom margin.
+Helps subheadings like the card and form titles stand out clearly beneath main section titles. */
+.subsection-title {
+	font-size: 1.5rem;
+	font-weight: 700;
+	color: black;
+	margin-bottom: 0.75rem;
+}
 
 
+/***************************************************************
 
+					Header & Navigation CSS
+
+*****************************************************************/
+
+/* Gives the main site header bar a dark background, this will match the dark top section behind the orange box, navigation links, and search bar. */
+.site-header {
+	background-color: black;
+}
+
+/* Added an inner padding that's 15px and stacks the header vertically (like a column...) */
+.header-container {
+	padding: 15px;
+	display: flex;
+	flex-direction: column;
+}
+
+/* Orange box at the top behind the logo, stretching the full width with an orange background.
+Added a 25px bottom padding to create the tall orange banner at the top of the image */
+.logo {
+	background-color: #c78c06;
+	width: 100%;
+	padding: 15px 15px 25px 15px;
+}
+/* Targets an img that also has a .logo class, keeping it 90px wide with a transparent background and no additional padding. This keeps the logo neatly sat inside. */
+.logo img.logo {
+	width: 90px;
+	height: auto;
+	padding: 0;
+	background: transparent;
+}
+
+/* This section completes the following:
+navigation wrapper spans across the full width of the header on mobile,
+removes default bullet points and stacks nav items in a column,
+makes every nav row full width and vertically stacked, having the text nicely centered,
+turns every link into a full-width clickable block with padding,
+orange text and a smooth transtion for hover or mobile touch states
+highlights the active pages link with a solid orange background,
+black text and bold weight so users can tell what section they're actively viewing*/
+.main-nav {
+	width: 100%;
+}
+
+.nav-list {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	width: 100%;
+}
+
+.nav-item {
+	width: 100%;
+	text-align: center;
+}
+
+.nav-link {
+	display: block;
+	padding: 14px 0;
+	font-size: 1.05rem;
+	color: #c78c06;
+	transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-link:active {
+	background-color: #c78c06;
+	color: black;
+	font-weight: 600;
+}
+
+.nav-link:hover:not(.active) {
+	background-color: black;
+}
+
+/* Searchbar
+places text input and search button side by side in a full width flex row just below the nav links,
+allows input to grow, being able to fill the remaining horizontal space with 40px height, white background, and black text
+creates a 42x40px button next to the input with an orange border, and centered it using flexbox. */
+.searchbar {
+	display: flex;
+	width: 100%;
+	margin-top: 5px;
+}
+
+.search-input {
+	flex: 1;
+	height: 40px;
+	padding: 0 12px;
+	border: none;
+	font-family: "Google Sans Flex", sans-serif;
+	font-size: 1rem;
+	background-color: white;
+	color: black;
+}
+
+.search-input::placeholder {
+	color: gray;
+}
+
+.search-button {
+	width: 42px;
+	height: 40px;
+	background-color: transparent;
+	border: 1px solid #c78c06;
+	color: #c78c06;
+	font-size: 1.1rem;
+	cursor: pointer;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
